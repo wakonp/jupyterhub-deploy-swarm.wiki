@@ -49,5 +49,5 @@ This configuration instructs the SwarmSpawner to create two volumes, which are l
 
 I first tried to use `'type' : 'nfs'`, which did not work out very well, but with `nfs4` everything works smooth. 
 
-This Docker Volumes come very handy in a DockerSwarm Setup, because if you like to mount stuff in docker services, you can't 💃. Docker service currently does not support `--privileged` or `--sys-cap-add`. You won't find it [here](https://docs.docker.com/engine/reference/commandline/service_create/#options). So the only way to mount something in a service is achieved with Docker Volumes. 
+This Docker Volumes come very handy in a DockerSwarm Setup, because if you like to mount stuff in docker services in an other way, you can't 💃. Docker service currently does not support `--privileged` or `--sys-cap-add`. You won't find it [here](https://docs.docker.com/engine/reference/commandline/service_create/#options). So the only way to mount something in a service is achieved with Docker Volumes. 
 
