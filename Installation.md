@@ -47,5 +47,7 @@ To add a worker to this swarm, run the following command:
     docker swarm join --token SWMTKN-XXXXXXX <ip>:2377
 
 ```
-Now go to your other nodes and copy the command above into the command line and press ENTER. If you need more support just read [this](https://docs.docker.com/engine/reference/commandline/swarm_init/#extended-description).
+Now go to your other nodes and copy the command above into the command line and press ENTER. 
+
+If you need more support just read [this](https://docs.docker.com/engine/reference/commandline/swarm_init/#extended-description).
 
