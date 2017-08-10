@@ -45,7 +45,7 @@ This configuration instructs the SwarmSpawner to create two volumes, which are l
     foo
 
 ***
-## NOTES:
+## NOTES
 
 I first tried to use `'type' : 'nfs'`, which did not work out very well, but with `nfs4` everything works smooth. 
 
