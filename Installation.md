@@ -1,6 +1,6 @@
 ## Docker Swarm
 ### Hosts
-My setup consists of three Windows 10 Hosts, which all have VirtualBox installed where one virtual machine with Debian(jessie) is running. 
+My setup consists of three Windows 10 Hosts, which all have VirtualBox installed. Within VirtualBox, one virtual machine with Debian(jessie) is running on each host.
 
 ```
 Distributor ID:	Debian
