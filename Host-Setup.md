@@ -1,19 +1,17 @@
-## Docker Swarm
-### Hosts
-My setup consists of three Windows 10 Hosts, which all have VirtualBox installed. Within VirtualBox, one virtual machine with Debian(jessie) is running on each host.
+The test setup for this repo included three Windows 10 Host machines with VirtualBox installed. On every Windows 10 Host one virtual machine with Debian Jessie 8.8 was used to install Docker. In the first approach Docker was installed on the Windows Host environment, but further steps including the initialization of the swarm mode were not possible, because the current version od Docker does not feature a multi-node swarm.
 
+> Currently, you cannot use Docker for Mac or Docker for Windows alone to test a multi-node swarm.
+[ref](https://docs.docker.com/engine/swarm/swarm-tutorial/#use-docker-for-mac-or-docker-for-windows)
+
+## Hosts running Docker
 ```
 Distributor ID:	Debian
 Description:	Debian GNU/Linux 8.8 (jessie)
 Release:	8.8
 Codename:	jessie
 ```
-
-I tried to start the whole project in the Windows 10 Host environment, but Docker Swarm was/is not available for Windows and Mac installations. 
-
-> Currently, you cannot use Docker for Mac or Windows alone to test a multi-node swarm. 
-https://docs.docker.com/engine/swarm/swarm-tutorial/#use-docker-for-mac-or-docker-for-windows
-### Docker
+This is very important because the [NFS container](https://github.com/ErezHorev/dockerized_nfs_server) may fail if your host system is based on ubuntu. I need to make further research why this happens but I can guarantee it works with Debian. 
+## Docker Version
 I installed Docker as explained [here](https://docs.docker.com/engine/installation/linux/docker-ce/debian/#install-using-the-repository) using version `17.06.0-ce`
 ```
 > docker version
@@ -34,7 +32,7 @@ Server:
  OS/Arch:      linux/amd64
  Experimental: false
 ```
-### Swarm initialization
+### Swarm mode initialization
 It is very important that all your nodes (VMs) can reach each other over the network. Because in this step the docker swarm get initialized. Therefore, you need to choose a "leader" node and type in following command:
 
 `docker swarm init`
@@ -50,4 +48,3 @@ To add a worker to this swarm, run the following command:
 Now go to your other nodes and copy the command above into the command line and press ENTER. 
 
 If you need more support just read [this](https://docs.docker.com/engine/reference/commandline/swarm_init/#extended-description).
-
