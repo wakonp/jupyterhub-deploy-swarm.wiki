@@ -6,4 +6,4 @@ This project demonstrates a working solution to overcome the large memory usage,
 
 This wiki contains nodes about all my findings and approaches while creating this project. Furthermore, I will explain the components and their features in the context of my project. I hope the project can be useful for other developers!
 
-Continue with [Host Setup](https://github.com/wakonp/jupyterhub-deploy-swarm/wiki/Introduction)
+Continue with [Host Setup](https://github.com/wakonp/jupyterhub-deploy-swarm/wiki/Host-Setup)
